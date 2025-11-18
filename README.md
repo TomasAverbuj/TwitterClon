@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Twitter Clone
 
 Un clon de Twitter creado con React, Vite, Tailwind CSS y Firebase. Este es un proyecto personal para demostrar habilidades y agregar a tu portfolio.
@@ -126,3 +127,6 @@ Proyecto creado para demostrar habilidades de desarrollo web.
 
 ¡Buena suerte con tu proyecto! 🚀
 
+=======
+# TwitterClon
+>>>>>>> f0473328b12cf01ab5cb33b57b848d210f5af36c
